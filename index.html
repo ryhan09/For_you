@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوت مخصوص تو ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#111,#1a1a1a,#000);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    color:white;
+}
+
+.card{
+    max-width:500px;
+    width:100%;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:30px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,0,80,.2);
+}
+
+h1{
+    color:#ff4d7a;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+p{
+    line-height:2;
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.heart{
+    font-size:40px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    50%{transform:scale(1.15);}
+}
+
+.btn{
+    width:100%;
+    border:none;
+    padding:16px;
+    border-radius:15px;
+    margin-top:12px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn1{
+    background:#ff4d7a;
+    color:white;
+}
+
+.btn2{
+    background:white;
+    color:#111;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+#result{
+    display:none;
+    margin-top:25px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(255,77,122,.15);
+    font-size:22px;
+    line-height:2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>یه دعوت کوچولو...</h1>
+
+<p>
+میخوام به یه دیت نصفه‌روز دو نفره دعوتت کنم...<br>
+یه روز مخصوص من و تو ✨<br>
+یه کم خندیدن، یه کم قدم زدن،
+یه کم ساختن خاطره‌ای که فقط مال خودمون باشه 😏
+<br><br>
+حاضری؟
+</p>
+
+<button class="btn btn1" onclick="showResult()">
+آره میام 🤍
+</button>
+
+<button class="btn btn2" onclick="showResult()">
+صددرصد میام 😌
+</button>
+
+<div id="result">
+❤️<br><br>
+مکان با تو<br>
+برنامه با من 😉
+</div>
+
+</div>
+
+<script>
+function showResult(){
+    document.getElementById("result").style.display="block";
+}
+</script>
+
+</body>
+</html>
